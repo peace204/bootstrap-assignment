@@ -1,0 +1,37 @@
+body{
+    background-color: grey;
+}
+
+@media(min-width:768px) {
+    .input-group{
+        width: 50%;
+    }
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    background-color: red;
+    color: white;
+}
+a:visited{
+    color: white;
+}
+
+.enroll{
+    border-radius: 20px;
+}
+
+.showcase{
+    margin-top: 70px;
+}
+
+.form label{
+    display: block;
+}
+.form input{
+    width: 80%;
+}
+    
